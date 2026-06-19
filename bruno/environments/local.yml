@@ -1,0 +1,6 @@
+name: local
+variables:
+  - name: base_url
+    value: http://localhost:3000
+  - name: token
+    value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJ0ZXN0QGdtYWlsLmNvbSIsImlhdCI6MTc4MTg1MDYzNSwiZXhwIjoxNzgxODU0MjM1fQ.dK4_rKtNYyhX5Hh3v8IdeBFb1F3XrwyWkflY3VBzvUw
